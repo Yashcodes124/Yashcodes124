@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="140" viewBox="0 0 896 140" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Yashwanth A — Computer Science Engineering Student</title>
+  <desc id="desc">Minimal editorial header for Yashwanth A (@Yashcodes124), Computer Science Engineering student focused on full-stack development and backend engineering.</desc>
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+    <linearGradient id="fade-light" x1="560" y1="0" x2="896" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="895" height="139" rx="10" />
+    </clipPath>
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 1.4px;
+        fill: #64748B;
+      }
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: -0.6px;
+        fill: #0F172A;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #475569;
+      }
+      .status-text {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #334155;
+      }
+      .pulse-ring {
+        transform-origin: 703px 38px;
+        animation: pulse 3s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; transform: scale(1); }
+        50% { opacity: 0.1; transform: scale(1.9); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring { animation: none; opacity: 0.25; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base card surface -->
+    <rect x="0.5" y="0.5" width="895" height="139" rx="10" fill="#FFFFFF" />
+
+    <!-- Subtle right-hand architectural dot field -->
+    <rect x="580" y="0" width="316" height="140" fill="url(#grid-light)" />
+    <rect x="580" y="0" width="316" height="140" fill="url(#fade-light)" />
+
+    <!-- Minimal geometric line detail on bottom-right -->
+    <path d="M740 108 H860" stroke="#E2E8F0" stroke-width="1" />
+    <path d="M780 96 H860" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="860" cy="108" r="2.5" fill="#2563EB" opacity="0.7" />
+    <circle cx="860" cy="96" r="2" fill="#94A3B8" opacity="0.6" />
+
+    <!-- Left architectural accent rule -->
+    <rect x="28" y="28" width="3" height="84" rx="1.5" fill="#2563EB" />
+
+    <!-- Typographic hierarchy -->
+    <text x="48" y="42" class="eyebrow">YASHCODES124  ·  COMPUTER SCIENCE ENGINEERING</text>
+    <text x="48" y="80" class="name">Yashwanth A</text>
+    <text x="48" y="106" class="subtitle">Third-year CS student focused on full-stack development and backend engineering</text>
+
+    <!-- Quiet status label -->
+    <rect x="687" y="24" width="181" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="703" cy="38" r="3.5" fill="#2563EB" class="pulse-ring" />
+    <circle cx="703" cy="38" r="3" fill="#2563EB" />
+    <text x="714" y="41.5" class="status-text">Open to Internships</text>
+  </g>
+
+  <!-- Crisp outer hairline border -->
+  <rect x="0.5" y="0.5" width="895" height="139" rx="10" stroke="#E2E8F0" stroke-width="1" />
+</svg>
