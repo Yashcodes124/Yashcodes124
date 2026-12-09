@@ -1,89 +1,82 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Yashwanth A — Computer Science Engineering student focused on full-stack development and backend engineering" src="./assets/header-light.svg" width="100%" />
-</picture>
+# Yashwanth A — Developer Portfolio
 
-Computer Science Engineering student interested in full-stack development, backend engineering, and building practical software applications. Currently strengthening core programming fundamentals with Java and Data Structures & Algorithms while preparing for software development internship opportunities.
+Editorial software developer portfolio built with **React 19**, **TypeScript**, **Tailwind CSS v4**, and **Vite**, highlighting full-stack and backend projects (**TrueHire** and **FocusFlow**), verified technical skill provenance, live public GitHub contribution activity, and ATS resume integration.
 
-## About Me
+## Homepage Information Architecture
 
-I am a third-year undergraduate student in Computer Science Engineering working toward a career as a software developer. Most of my hands-on work centers on building practical full-stack web applications—from structured frontend interfaces to relational database schemas and REST APIs.
+The portfolio homepage follows a linear 8-section editorial flow with synchronized scroll-spy navigation (`Work`, `About`, `Skills`, `Activity`, `Contact`) and a dedicated `Resume` modal action:
 
-Alongside project development, I focus on strengthening my computer science fundamentals through Core Java, Data Structures and Algorithms, and backend engineering concepts. I prefer learning by building real projects, iterating on feedback, and writing clear, maintainable code.
+1. **Hero (`src/components/HeroSection.tsx`)** — Software Developer positioning (Full-Stack & Backend Development | Computer Science Engineering Student), concise summary, Selected Work & Resume CTAs, and daylight workspace visual.
+2. **Selected Work (`src/components/SelectedWorkSection.tsx`)** — Two vertically stacked project cards (`01 — TrueHire` primary featured, `02 — FocusFlow` secondary featured) linking to dedicated case-study routes (`/projects/truehire` and `/projects/focusflow`).
+3. **About (`src/components/AboutSection.tsx`)** — Background, 8th-semester internship target roles, integrated VTU B.E. Computer Science and Engineering education details (no separate Education section), and verified certifications.
+4. **Technical Skills (`src/components/TechStackSection.tsx`)** — Interactive provenance-based grouping across five categories: *Project Experience*, *Project-Specific Technologies* (Prisma for TrueHire; Drizzle ORM, SSE, and OAuth for FocusFlow), *Academic Foundation*, *Currently Learning* (Spring Boot, Java backend development, MongoDB), and *Tools*.
+5. **Engineering Approach (`src/components/EngineeringApproachSection.tsx`)** — Core development habits across relational data modeling, deterministic logic, security/reliability defaults, and code clarity.
+6. **GitHub Activity (`src/components/GitHubActivitySection.tsx`)** — Live public GitHub contribution calendar/heatmap for `@Yashcodes124`.
+7. **Contact (`src/components/ContactSection.tsx`)** — Direct email copy, `mailto:` CTA, GitHub and LinkedIn links, and Resume modal trigger.
+8. **Footer (`src/components/Footer.tsx`)** — Minimal identity summary and quick navigation links.
 
-## Technical Skills
+## Case-Study Routes
 
-| Area | Technologies |
-| :--- | :--- |
-| **Programming** | `Java` · `TypeScript` · `JavaScript` |
-| **Frontend** | `React` · `HTML` · `CSS` · `Tailwind CSS` |
-| **Backend** | `Node.js` · `Express.js` · `REST APIs` |
-| **Database** | `PostgreSQL` |
-| **Tools** | `Git` · `GitHub` · `Vite` · `Vitest` |
+Detailed system architecture pipelines, persistence layer details, implemented capabilities, and engineering trade-offs live on dedicated case-study views (`src/components/ProjectCaseStudyPage.tsx`) handled by a lightweight history-API router (`src/utils/router.ts`):
 
-## Currently Learning
+- `/projects/truehire` — **TrueHire** (closed-loop resume intelligence, multi-ATS syncing, deterministic skill ontology matching, adaptive mock interviews, Prisma + PostgreSQL).
+- `/projects/focusflow` — **FocusFlow** (calendar-aware capacity planning, hourly time-blocking, SSE-synced Pomodoro timer, Google Calendar OAuth, Drizzle ORM + PostgreSQL).
 
-- **Core Java & Object-Oriented Programming** — Reinforcing OOP principles, collections, and clean language fundamentals.
-- **Data Structures & Algorithms in Java** — Practicing problem-solving patterns, algorithmic thinking, and complexity analysis.
-- **Java Backend Development Fundamentals** — Exploring server-side programming concepts within the Java ecosystem.
-- **Backend Architecture & API Design** — Learning how to structure maintainable REST APIs, authentication flows, and modular backend services.
-- **Database Concepts & SQL** — Deepening my understanding of relational schema design, indexing, and SQL querying in PostgreSQL.
-- **Software Engineering & System Design Fundamentals** — Studying testing practices, code organization, and introductory system design concepts.
+## Resume Integration
 
-## Featured Projects
+The `Resume` button (available in the header, hero, About section, Contact section, and footer) opens `src/components/ResumeModal.tsx`, which displays the verified ATS resume summary and checks for a downloadable PDF at:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yashcodes124/TrueHire">TrueHire</a></h3>
-      <p>Evidence-based interview-readiness platform connecting resume analysis, role matching, and mock interview practice.</p>
-      <p><strong>Problem addressed:</strong> Career tools separate resume editing, job browsing, and mock interviews, making it hard to identify key skill gaps or substantiate resume claims.</p>
-      <p><strong>Implemented functionality:</strong></p>
-      <ul>
-        <li>PDF, DOCX, and plain-text resume parsing into structured skill profiles with inline editing.</li>
-        <li>Job syncing from Greenhouse, Lever, and Ashby boards with deterministic skill-gap matching, score simulation, and Role-Fit Radar grouping.</li>
-        <li>Evidence-bounded resume tailoring, adaptive AI mock interviews with 5-dimension rubric evaluation, and an application tracker.</li>
-      </ul>
-      <p><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express.js</code> · <code>PostgreSQL</code> · <code>Zod</code></p>
-      <p><a href="https://github.com/Yashcodes124/TrueHire"><strong>View Repository &rarr;</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yashcodes124/FocusFlow">FocusFlow</a></h3>
-      <p>Full-stack productivity workspace uniting daily task management, habit tracking, timed focus sessions, scheduling, and notes.</p>
-      <p><strong>Problem addressed:</strong> Spreading tasks, schedules, focus timers, and notes across disconnected apps causes context switching and unrealistic daily planning.</p>
-      <p><strong>Implemented functionality:</strong></p>
-      <ul>
-        <li>JWT authentication with token revocation, task CRUD with categories, tags, search, and attachments, plus daily focus capacity tracking.</li>
-        <li>Hourly day timeline with time-blocking, conflict detection, and optional two-way Google Calendar sync.</li>
-        <li>Server-synced Pomodoro timer over Server-Sent Events (SSE), habit streaks, bidirectional Markdown notes-to-tasks sync, and workflow automations.</li>
-      </ul>
-      <p><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express.js</code> · <code>PostgreSQL</code> · <code>Drizzle ORM</code> · <code>SSE</code></p>
-      <p><a href="https://github.com/Yashcodes124/FocusFlow"><strong>View Repository &rarr;</strong></a></p>
-    </td>
-  </tr>
-</table>
+```text
+public/resume/Yashwanth_A_Resume.pdf
+```
 
-## GitHub Activity
+- When `public/resume/Yashwanth_A_Resume.pdf` is present and served as `application/pdf`, the modal automatically activates direct **Download PDF** (`download="Yashwanth_A_Resume.pdf"`) and **Open** links that work on desktop and mobile.
+- If the PDF has not been added yet, the modal displays a clear notice with the exact path rather than serving a placeholder or broken download.
 
-<p>
-  <a href="https://github.com/Yashcodes124">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Yashcodes124&disable_animations=true&border_radius=8&background=0D1117&border=30363D&stroke=30363D&ring=60A5FA&fire=60A5FA&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=94A3B8&sideLabels=94A3B8&dates=8B949E" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Yashcodes124&disable_animations=true&border_radius=8&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=2563EB&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B" />
-      <img alt="GitHub contribution streak and total contributions for Yashcodes124" src="https://streak-stats.demolab.com/?user=Yashcodes124&disable_animations=true&border_radius=8&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=2563EB&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B" height="155" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Yashcodes124?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Yashcodes124&layout=compact&card_width=380&disable_animations=true&border_radius=8&bg_color=0D1117&title_color=F0F6FC&text_color=94A3B8&border_color=30363D" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Yashcodes124&layout=compact&card_width=380&disable_animations=true&border_radius=8&bg_color=FFFFFF&title_color=0F172A&text_color=475569&border_color=E2E8F0" />
-      <img alt="Most used programming languages across Yashcodes124 repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Yashcodes124&layout=compact&card_width=380&disable_animations=true&border_radius=8&bg_color=FFFFFF&title_color=0F172A&text_color=475569&border_color=E2E8F0" height="155" />
-    </picture>
-  </a>
-</p>
+## GitHub Contribution Graph
 
----
+`src/components/GitHubActivitySection.tsx` fetches live public contribution data directly from the token-free public endpoint:
 
-<sub>Building consistently, learning in public, and open to software development internship opportunities.</sub>
+```text
+https://github-contributions-api.jogruber.de/v4/Yashcodes124?y=last
+```
+
+- **No secrets or tokens** are stored or exposed in frontend code.
+- **No hardcoded sample data** or fabricated counts are used.
+- `src/utils/githubActivity.ts` validates and transforms the 52-week response into accessible calendar rows styled with the portfolio's cobalt intensity scale.
+- Includes a fixed-height loading skeleton, keyboard-focusable daily cells with exact date/count readout, and a graceful error fallback with a Retry action and direct link to `https://github.com/Yashcodes124`.
+
+## Motion & Animation Approach
+
+All animations use existing dependencies (zero extra animation packages) via GPU-composited `transform` and `opacity` keyframes in `src/index.css` plus a lightweight `IntersectionObserver` wrapper (`src/components/Reveal.tsx`):
+
+- Staggered hero text and visual entrance (`animate-hero-enter`, `animate-hero-visual`).
+- Subtle scroll-reveal transitions (`Reveal`) for sections, project cards, skill groups, and case-study blocks.
+- Animated active navigation underline indicator and smooth mobile drawer transitions (`Header.tsx`).
+- Smooth route transitions (`animate-route-enter`) and modal backdrop/panel transitions (`animate-modal-backdrop`, `animate-modal-panel`).
+- Full `@media (prefers-reduced-motion: reduce)` compliance across CSS and JavaScript observers.
+
+## Project Structure
+
+- `src/data/profileData.ts` — Single source of truth for identity, education, certifications, provenance-grouped skills, engineering principles, and TrueHire/FocusFlow case studies.
+- `src/components/` — Modular UI sections (`Header`, `HeroSection`, `SelectedWorkSection`, `AboutSection`, `TechStackSection`, `EngineeringApproachSection`, `GitHubActivitySection`, `ContactSection`, `Footer`, `ProjectCaseStudyPage`, `ResumeModal`, `Reveal`).
+- `src/utils/` — Pure, unit-tested helpers (`router.ts`, `githubActivity.ts`, `profile.ts`, `profile.test.ts`).
+
+## Local Setup & Scripts
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server on http://localhost:3000
+npm run dev
+
+# Run TypeScript type-checking
+npm run lint
+
+# Run unit tests
+npm test
+
+# Create production build
+npm run build
+```

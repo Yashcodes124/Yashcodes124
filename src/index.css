@@ -12,6 +12,11 @@
     scroll-behavior: smooth;
     color: #111318;
     background-color: #F8F9FA;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -25,5 +30,102 @@
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
     }
+  }
+}
+
+/* Deliberate, GPU-composited motion utilities (transform & opacity only) */
+@keyframes editorial-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes editorial-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-panel-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes route-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-hero-enter {
+  animation: editorial-fade-up 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-visual {
+  animation: editorial-fade-up 620ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+}
+
+.animate-modal-backdrop {
+  animation: editorial-fade-in 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-panel {
+  animation: modal-panel-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-route-enter {
+  animation: route-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-block {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 460ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 460ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-block[data-visible="true"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-enter,
+  .animate-hero-visual,
+  .animate-modal-backdrop,
+  .animate-modal-panel,
+  .animate-route-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-block {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
   }
 }
