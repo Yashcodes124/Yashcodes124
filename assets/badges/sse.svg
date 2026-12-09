@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="32" viewBox="0 0 69 32" fill="none" role="img" aria-label="SSE">
+  <title>SSE</title>
+  <rect x="0.5" y="3" width="68" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <svg x="11" y="9" width="14" height="14" viewBox="0 0 24 24" fill="#38BDF8"><title>Lightning</title><path d="M12 0L1.75 6v12L12 24l10.25-6V6zm-1.775 18l1.08-4.657-2.428-2.397L13.79 6l-1.082 4.665 2.414 2.384z"/></svg>
+  <text x="32" y="20" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">SSE</text>
+</svg>

@@ -1,31 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="140" viewBox="0 0 896 140" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="154" viewBox="0 0 896 154" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Yashwanth A — Computer Science Engineering Student</title>
-  <desc id="desc">Minimal editorial header for Yashwanth A (@Yashcodes124), Computer Science Engineering student focused on full-stack development and backend engineering.</desc>
+  <desc id="desc">Minimal dark editorial header for Yashwanth A (@Yashcodes124), B.E. Computer Science and Engineering student affiliated with VTU, focused on full-stack and backend development.</desc>
   <defs>
-    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#30363D" opacity="0.9" />
-    </pattern>
-    <linearGradient id="fade-dark" x1="560" y1="0" x2="896" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="1" />
-      <stop offset="45%" stop-color="#0D1117" stop-opacity="0.2" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="896" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="60%" stop-color="#101622" />
+      <stop offset="100%" stop-color="#0D1117" />
     </linearGradient>
-    <clipPath id="card-clip-dark">
-      <rect x="0.5" y="0.5" width="895" height="139" rx="10" />
+    <radialGradient id="ambient-glow" cx="84%" cy="18%" r="48%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shimmer-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dot-grid-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#3B4758" opacity="0.8" />
+    </pattern>
+    <linearGradient id="grid-mask-grad-dark" x1="540" y1="0" x2="896" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="45%" stop-color="#666666" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <mask id="grid-mask-dark">
+      <rect x="540" y="0" width="356" height="154" fill="url(#grid-mask-grad-dark)" />
+    </mask>
+    <clipPath id="frame-clip-dark">
+      <rect x="0.5" y="0.5" width="895" height="153" rx="12" />
     </clipPath>
     <style>
       .eyebrow {
-        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
         font-size: 11px;
         font-weight: 500;
-        letter-spacing: 1.4px;
+        letter-spacing: 1.3px;
         fill: #8B949E;
       }
       .name {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 30px;
+        font-size: 32px;
         font-weight: 700;
-        letter-spacing: -0.6px;
+        letter-spacing: -0.7px;
         fill: #F0F6FC;
       }
       .subtitle {
@@ -34,55 +51,73 @@
         font-weight: 400;
         fill: #94A3B8;
       }
-      .status-text {
-        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      .pill-text {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
         font-size: 11px;
         font-weight: 500;
         fill: #C9D1D9;
       }
+      .meta-stack {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 400;
+        fill: #8B949E;
+      }
       .pulse-ring {
-        transform-origin: 703px 38px;
-        animation: pulse 3s ease-in-out infinite;
+        transform-origin: 672px 40px;
+        animation: pulse 3.2s ease-in-out infinite;
+      }
+      .scan-bar {
+        animation: scan 7s ease-in-out infinite;
       }
       @keyframes pulse {
         0%, 100% { opacity: 0.45; transform: scale(1); }
-        50% { opacity: 0.1; transform: scale(1.9); }
+        50% { opacity: 0.08; transform: scale(2); }
+      }
+      @keyframes scan {
+        0%, 100% { transform: translateX(-180px); opacity: 0.35; }
+        50% { transform: translateX(620px); opacity: 0.9; }
       }
       @media (prefers-reduced-motion: reduce) {
         .pulse-ring { animation: none; opacity: 0.25; }
+        .scan-bar { animation: none; opacity: 0.5; transform: translateX(200px); }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#card-clip-dark)">
-    <!-- Base card surface matching GitHub Dark -->
-    <rect x="0.5" y="0.5" width="895" height="139" rx="10" fill="#0D1117" />
+  <g clip-path="url(#frame-clip-dark)">
+    <!-- Obsidian card surface with subtle radial cobalt sheen -->
+    <rect x="0.5" y="0.5" width="895" height="153" rx="12" fill="url(#bg-dark)" />
+    <rect x="0.5" y="0.5" width="895" height="153" rx="12" fill="url(#ambient-glow)" />
 
-    <!-- Subtle right-hand architectural dot field -->
-    <rect x="580" y="0" width="316" height="140" fill="url(#grid-dark)" />
-    <rect x="580" y="0" width="316" height="140" fill="url(#fade-dark)" />
+    <!-- Subtle top animated hairline glint -->
+    <rect x="0" y="0" width="260" height="2" fill="url(#shimmer-line)" class="scan-bar" />
 
-    <!-- Minimal geometric line detail on bottom-right -->
-    <path d="M740 108 H860" stroke="#30363D" stroke-width="1" />
-    <path d="M780 96 H860" stroke="#30363D" stroke-width="1" />
-    <circle cx="860" cy="108" r="2.5" fill="#60A5FA" opacity="0.8" />
-    <circle cx="860" cy="96" r="2" fill="#6E7681" opacity="0.7" />
+    <!-- Seamless masked architectural dot matrix on right -->
+    <rect x="540" y="0" width="356" height="154" fill="url(#dot-grid-dark)" mask="url(#grid-mask-dark)" />
 
-    <!-- Left architectural accent rule -->
-    <rect x="28" y="28" width="3" height="84" rx="1.5" fill="#60A5FA" />
+    <!-- Subtle architectural hairline rule & node accent -->
+    <path d="M622 126 H860" stroke="#242C37" stroke-width="1" />
+    <circle cx="860" cy="126" r="2.5" fill="#60A5FA" opacity="0.85" />
 
-    <!-- Typographic hierarchy -->
-    <text x="48" y="42" class="eyebrow">YASHCODES124  ·  COMPUTER SCIENCE ENGINEERING</text>
-    <text x="48" y="80" class="name">Yashwanth A</text>
-    <text x="48" y="106" class="subtitle">Third-year CS student focused on full-stack development and backend engineering</text>
+    <!-- Left cobalt editorial accent line -->
+    <rect x="30" y="30" width="3" height="94" rx="1.5" fill="#3B82F6" />
 
-    <!-- Quiet status label -->
-    <rect x="687" y="24" width="181" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <circle cx="703" cy="38" r="3.5" fill="#60A5FA" class="pulse-ring" />
-    <circle cx="703" cy="38" r="3" fill="#60A5FA" />
-    <text x="714" y="41.5" class="status-text">Open to Internships</text>
+    <!-- Primary identity typography -->
+    <text x="50" y="45" class="eyebrow">YASHCODES124  ·  B.E. COMPUTER SCIENCE &amp; ENGINEERING · VTU</text>
+    <text x="50" y="86" class="name">Yashwanth A</text>
+    <text x="50" y="114" class="subtitle">Full-Stack &amp; Backend Development  ·  Building practical web applications</text>
+
+    <!-- Rounded status pill -->
+    <rect x="656" y="26" width="208" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <circle cx="672" cy="40" r="3.5" fill="#60A5FA" class="pulse-ring" />
+    <circle cx="672" cy="40" r="3" fill="#60A5FA" />
+    <text x="683" y="43.5" class="pill-text">Open to 8th-Sem Internships</text>
+
+    <!-- Quiet monospace focus signature -->
+    <text x="860" y="114" text-anchor="end" class="meta-stack">Java · TypeScript · Node.js · PostgreSQL</text>
   </g>
 
-  <!-- Crisp outer hairline border -->
-  <rect x="0.5" y="0.5" width="895" height="139" rx="10" stroke="#30363D" stroke-width="1" />
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="895" height="153" rx="12" stroke="#30363D" stroke-width="1" />
 </svg>
