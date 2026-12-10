@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="32" viewBox="0 0 420 32" fill="none" role="img" aria-label="Full-Stack Developer · Backend Development Enthusiast · Software Developer · Developer &amp; Builder">
+  <title>Developer Roles — Full-Stack Developer, Backend Development Enthusiast, Software Developer, Developer &amp; Builder</title>
+  <defs>
+    <style>
+      .role {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.35px;
+        fill: #60A5FA;
+      }
+      .prompt {
+        fill: #4B5563;
+      }
+      .r1 { opacity: 1; animation: roleOne 14s ease-in-out infinite; }
+      .r2 { opacity: 0; animation: roleTwo 14s ease-in-out infinite; }
+      .r3 { opacity: 0; animation: roleThree 14s ease-in-out infinite; }
+      .r4 { opacity: 0; animation: roleFour 14s ease-in-out infinite; }
+
+      @keyframes roleOne {
+        0%, 20% { opacity: 1; transform: translateY(0); }
+        24%, 96% { opacity: 0; transform: translateY(-5px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes roleTwo {
+        0%, 23% { opacity: 0; transform: translateY(5px); }
+        27%, 45% { opacity: 1; transform: translateY(0); }
+        49%, 100% { opacity: 0; transform: translateY(-5px); }
+      }
+      @keyframes roleThree {
+        0%, 48% { opacity: 0; transform: translateY(5px); }
+        52%, 70% { opacity: 1; transform: translateY(0); }
+        74%, 100% { opacity: 0; transform: translateY(-5px); }
+      }
+      @keyframes roleFour {
+        0%, 73% { opacity: 0; transform: translateY(5px); }
+        77%, 95% { opacity: 1; transform: translateY(0); }
+        99%, 100% { opacity: 0; transform: translateY(-5px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .r1 { animation: none; opacity: 1; transform: none; }
+        .r2, .r3, .r4 { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <text x="210" y="21" text-anchor="middle" class="role r1"><tspan class="prompt">› </tspan>Full-Stack Developer</text>
+  <text x="210" y="21" text-anchor="middle" class="role r2"><tspan class="prompt">› </tspan>Backend Development Enthusiast</text>
+  <text x="210" y="21" text-anchor="middle" class="role r3"><tspan class="prompt">› </tspan>Software Developer</text>
+  <text x="210" y="21" text-anchor="middle" class="role r4"><tspan class="prompt">› </tspan>Developer &amp; Builder</text>
+</svg>

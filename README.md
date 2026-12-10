@@ -1,25 +1,38 @@
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Yashwanth A — B.E. Computer Science and Engineering student focused on full-stack and backend development" src="./assets/header-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Yashwanth A. — Full-stack and backend development, building practical software." src="./assets/hero-dark.svg" width="540" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/roles-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/roles-light.svg" />
+  <img alt="Full-Stack Developer · Backend Development Enthusiast · Software Developer · Developer &amp; Builder" src="./assets/roles-dark.svg" width="420" />
 </picture>
 
 <br />
 
-Computer Science Engineering student interested in full-stack development, backend engineering, and building practical software applications. Currently in my **7th semester (VTU)** and preparing for **8th-semester software development internship opportunities**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="720" />
+</picture>
+
+</div>
 
 ## About Me
 
-- **Education** — Pursuing B.E. in Computer Science and Engineering at Bangalore College of Engineering and Technology (VTU, 2023–2027), heading into my final academic year.
-- **Hands-On Building** — Focused on full-stack and backend web applications with structured REST APIs, authentication, and relational PostgreSQL databases.
-- **Core Fundamentals** — Strengthening problem-solving through Java, Object-Oriented Programming, and Data Structures & Algorithms.
-- **Continuous Learning** — Learning by building real projects, iterating on architecture, and writing clean, maintainable code.
+I enjoy building practical software that solves real problems and feels clean to use. Most of my hands-on work spans full-stack and backend development — building React and TypeScript interfaces, designing structured Node.js and Express.js REST APIs, and modeling relational data in PostgreSQL.
+
+I like looking past the interface to understand how systems actually work underneath, from authentication and data flow to real-time synchronization. Alongside web applications, I use Java for core programming, OOP, and DSA, and I'm gradually expanding into Java-based server-side development.
 
 ## Featured Projects
 
 ### 01 · [TrueHire](https://github.com/Yashcodes124/TrueHire) &nbsp;<sub>PRIMARY FEATURED</sub>
 
-> Evidence-based career-readiness and interview-preparation platform connecting resume analysis, job matching, and mock interviews into a closed skill-verification loop.
+> Evidence-based career-readiness and interview-preparation platform connecting resume analysis, job matching, and mock interviews into one closed feedback loop.
 
 <p>
   <a href="https://github.com/Yashcodes124/TrueHire">
@@ -27,9 +40,9 @@ Computer Science Engineering student interested in full-stack development, backe
   </a>
 </p>
 
-- **Resume Analysis & Job Matching** — Parses uploaded resumes (PDF, DOCX, text) into structured skill profiles and syncs active engineering postings across ATS boards for deterministic skill-gap tracking.
-- **Mock Interviews & Tracking** — Runs adaptive mock interviews with rubric-based skill verification and manages job applications across pipeline stages.
-- **Backend & Persistence** — Modular Node.js and Express.js backend with protected REST APIs, JWT & bcrypt authentication, PostgreSQL persistence, and a React + TypeScript frontend.
+- **Resume Analysis & Skill-Gap Tracking** — Parses uploaded resumes into structured skill profiles and scores role fit deterministically against active engineering postings.
+- **Mock Interviews & Application Pipeline** — Runs adaptive mock interviews that record verified skill evidence alongside job application tracking.
+- **Full-Stack Architecture** — React and TypeScript frontend paired with a Node.js and Express.js REST API, JWT authentication, and PostgreSQL persistence.
 
 <p>
   <img src="./assets/badges/react.svg" alt="React" height="32" />
@@ -39,7 +52,6 @@ Computer Science Engineering student interested in full-stack development, backe
   <img src="./assets/badges/expressjs.svg" alt="Express.js" height="32" />
   <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" height="32" />
   <img src="./assets/badges/jwt.svg" alt="JWT" height="32" />
-  <img src="./assets/badges/bcrypt.svg" alt="bcrypt" height="32" />
 </p>
 
 **[Explore TrueHire Repository &rarr;](https://github.com/Yashcodes124/TrueHire)**
@@ -48,11 +60,11 @@ Computer Science Engineering student interested in full-stack development, backe
 
 ### 02 · [FocusFlow](https://github.com/Yashcodes124/FocusFlow)
 
-> Deep-work and task-management workspace uniting daily tasks, calendar time-blocking, habit tracking, and real-time synchronized focus sessions.
+> Deep-work and productivity workspace uniting task management, habit tracking, calendar time-blocking, and real-time synchronized focus sessions.
 
-- **Tasks, Habits & Time-Blocking** — Prioritized task management, daily capacity planning, hourly calendar time-blocking, habit streak tracking, and background reminder workflows.
-- **Real-Time Sync & Integrations** — Multi-device Pomodoro focus timer synchronized via **Server-Sent Events (SSE)**, plus two-way **Google Calendar OAuth** integration.
-- **Full-Stack Architecture** — React and TypeScript frontend paired with an Express.js REST API, JWT & bcrypt authentication, Drizzle ORM, and PostgreSQL persistence.
+- **Tasks, Habits & Time-Blocking** — Manages daily priorities, habit streaks, hourly calendar time-blocking, and scheduled reminder workflows.
+- **Real-Time Focus & Calendar Sync** — Keeps Pomodoro focus sessions synchronized across sessions with **Server-Sent Events (SSE)** alongside **Google Calendar** integration.
+- **Backend & Persistence** — Built with React, TypeScript, Node.js, Express.js, JWT authentication, Drizzle ORM, and PostgreSQL.
 
 <p>
   <img src="./assets/badges/react.svg" alt="React" height="32" />
@@ -67,7 +79,7 @@ Computer Science Engineering student interested in full-stack development, backe
 
 **[Explore FocusFlow Repository &rarr;](https://github.com/Yashcodes124/FocusFlow)**
 
-## Technical Skills
+## Tech Stack
 
 **Languages**
 <p>
@@ -84,7 +96,6 @@ Computer Science Engineering student interested in full-stack development, backe
   <img src="./assets/badges/css3.svg" alt="CSS3" height="32" />
   <img src="./assets/badges/tailwindcss.svg" alt="Tailwind CSS" height="32" />
   <img src="./assets/badges/vite.svg" alt="Vite" height="32" />
-  <img src="./assets/badges/bootstrap.svg" alt="Bootstrap" height="32" />
 </p>
 
 **Backend**
@@ -93,7 +104,6 @@ Computer Science Engineering student interested in full-stack development, backe
   <img src="./assets/badges/expressjs.svg" alt="Express.js" height="32" />
   <img src="./assets/badges/rest-apis.svg" alt="REST APIs" height="32" />
   <img src="./assets/badges/jwt.svg" alt="JWT" height="32" />
-  <img src="./assets/badges/bcrypt.svg" alt="bcrypt" height="32" />
 </p>
 
 **Database**
@@ -111,23 +121,18 @@ Computer Science Engineering student interested in full-stack development, backe
   <img src="./assets/badges/render.svg" alt="Render" height="32" />
 </p>
 
-## Currently Learning
+## Currently Exploring
 
-- **Core Java & OOP** — Reinforcing object-oriented design and core language fundamentals.
-- **Data Structures & Algorithms (Java)** — Practicing problem-solving patterns and complexity analysis.
-- **Java Backend Fundamentals** — Exploring server-side development concepts in the Java ecosystem.
-- **Backend Architecture & REST API Design** — Structuring modular services, auth flows, and clean API contracts.
-- **Databases & SQL** — Strengthening relational schema design, queries, and PostgreSQL fundamentals.
-- **Software Engineering Fundamentals** — Writing testable, maintainable code and studying core design principles.
+- **AI-Assisted Development & Practical LLM Integration** — Building with AI-powered developer workflows and exploring where LLMs add genuine utility inside real applications.
+- **Backend Engineering Patterns** — Focusing on cleaner service structure, API design, and dependable server-side behavior.
+- **Java Server-Side Development** — Extending my Java foundation into backend services and server-side architecture.
+- **Modern Tooling & Automation** — Experimenting with developer tools and workflows that make building and shipping faster.
 
-## Education & Certifications
+## Beyond the Code
 
-**Bangalore College of Engineering and Technology** · *B.E. Computer Science and Engineering (VTU, 2023–2027)*  
-CGPA: **8.3/10** *(up to 6th semester)*
+Outside of main projects, I enjoy tinkering with small side ideas, testing out new tools, and taking apart interesting systems just to understand how they work.
 
-- **AI Upskilling Certificate: Hands-On Development from Model to App** — Qualcomm Academy & Arduino
-- **Cloud Computing Fundamentals** — IBM
-- **The Complete Web Development Bootcamp** — Dr. Angela Yu, Udemy
+I'm drawn to creative problem-solving and long-form storytelling built around persistence, steady growth, and earning progress one step at a time — the same mindset I try to bring into every project I build.
 
 ## GitHub Activity
 
@@ -136,11 +141,19 @@ CGPA: **8.3/10** *(up to 6th semester)*
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashcodes124&theme=github_dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashcodes124&theme=default" />
-      <img alt="GitHub 12-month contribution activity graph and profile summary for Yashcodes124" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashcodes124&theme=github_dark" width="100%" />
+      <img alt="GitHub contribution activity graph for Yashcodes124" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashcodes124&theme=github_dark" width="100%" />
     </picture>
   </a>
 </p>
 
----
+<div align="center">
 
-<sub>Building steadily, learning through real projects, and preparing for 8th-semester software development internships.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="720" />
+</picture>
+
+<sub>Always building, experimenting, and refining the craft.</sub>
+
+</div>
